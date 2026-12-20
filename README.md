@@ -316,3 +316,12 @@ test/<issue-number>-<description>        # Test improvements
 - [Stellar SDK (JS)](https://github.com/stellar/js-stellar-sdk)
 - [SEP-41 Token Standard](https://github.com/stellar/stellar-protocol/blob/master/ecosystem/sep-0041.md)
 - [drips.network](https://www.drips.network)
+
+## Issues Resolved
+
+This release addresses the following issues:
+
+- #1664 — Report and comparison format compatibility
+- #1674 — PostgreSQL role bootstrap and least privilege documentation
+- #1665 — Stable artifact name in CI frontend job
+- #1675 — Deterministic repository link checking in CI
